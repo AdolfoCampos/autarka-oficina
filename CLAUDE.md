@@ -34,7 +34,12 @@ Flujo: mensaje entrante (`mensajes/nuevos/`) → Recepción → si hay interés 
 
 Reglas de oro: nada se envía ni se publica sin aprobación de Adolfo; nadie inventa precios ni plazos; los precios oficiales se escriben aquí en este archivo cuando Adolfo los defina.
 
-Precios y alcance de la Oficina Virtual IA: (pendiente, los define Adolfo)
+Precios y alcance de la Oficina Virtual IA (TENTATIVOS, Adolfo aún los afina; nada se cotiza a un cliente sin su aprobación):
+- Implementación: 9,000 (pago único).
+- Mantenimiento mensual: entre 2,000 y 3,000.
+- Aparte, el cliente paga el consumo de IA (tokens) que use su oficina; el mecanismo exacto está por definir.
+- Equipo básico: Recepción, Director (puente entre la oficina y el dueño), Web y Comercial.
+- Ideas de módulos extra a futuro: Marketing Digital y Operaciones (almacén/inventario).
 
 ## Pendiente a propósito
 Chat con cada agente dentro de la oficina y botón de aprobar trabajos: lo pidió dejar para después.

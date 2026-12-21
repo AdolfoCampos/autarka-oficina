@@ -6,12 +6,13 @@
 - Node 22, Git y Claude Code instalados en Windows; sesión iniciada con plan Pro.
 - Plugin Agent Office instalado; oficina 3D abierta en http://127.0.0.1:4777 en modo Live.
 - Prueba con agentes backend y frontend: la oficina refleja la actividad.
+- Equipo de Autarka (recepcion, comercial, marketing, web + Dirección con `/revision`) corrió el recorrido completo: Recepción abrió el caso de Laura, Marketing dejó 3 borradores, Dirección resumió lo que Adolfo debe aprobar.
 
 ## En curso
-- Equipo de Autarka escrito (recepcion, comercial, marketing, web + Dirección con `/revision`). Falta que Adolfo lo pruebe en su PC con el mensaje de ejemplo.
+- Ajustes al equipo según lo que se vea en las pruebas.
 
 ## Siguiente
-1. Probar el recorrido completo con `mensajes/nuevos/ejemplo-001.md` y ajustar.
+1. Definir cómo se paga el consumo de IA de cada cliente (medir consumo real en pruebas).
 2. Colores de la marca y traducción de la interfaz al español.
 3. Memoria compartida (MCP) y skills por agente.
 4. Arreglar JARVIS para Windows (`findClaude`, separador de PATH).
