@@ -1,0 +1,30 @@
+# Autarka Oficina — Instrucciones del proyecto
+
+## Qué construimos
+Una **oficina virtual con agentes de IA** para Autarka Systems (empresa de Adolfo Campos que vende "Oficinas Virtuales IA"). Replicamos el método de Behkruz (GitHub: GENERAL009 / bekhruztbx) y luego lo adaptamos a Autarka.
+
+Piezas de referencia (todas MIT):
+- **Agent Office** (`GENERAL009/Agent-Office`): plugin de Claude Code. Los hooks mandan eventos a un servidor local (127.0.0.1:4777) y una oficina 3D los muestra en vivo.
+- **JARVIS**: voz del equipo; usa `claude -p`. Necesita arreglo para Windows.
+- **ai-creative-team** (episodio 6): un agente con skills, memoria MCP y `CLAUDE.md`.
+
+## Reglas de trabajo
+1. Empezamos de cero. No reutilizar nada hecho antes con GPT. Solo marca y oferta de Autarka al final.
+2. Primero que funcione tal cual lo publicó Behkruz; después adaptar.
+3. Claude escribe el código; Adolfo lo ejecuta en su PC (Windows) y reporta lo que ve.
+4. Algo se marca como hecho solo cuando Adolfo lo vio funcionando.
+5. Responder a Adolfo en español, con pasos cortos, una línea de PowerShell a la vez.
+6. Nunca subir claves ni contraseñas al repo.
+
+## Entorno de Adolfo
+- Windows, PowerShell, Node 22 (Node 24 rompe los hooks).
+- Claude Code 2.1.353, plan Claude Pro.
+- Carpeta de prueba: `C:\Users\adolf\prueba-oficina`.
+
+## Marca de Autarka (para la etapa de adaptación)
+Petróleo #19343B · Menta #61B692 · Lima #A6C35F · Ámbar #F0A52A · Crema #FCF3D5.
+Fuentes: Titillium Web, Bebas Neue, Work Sans. Lema: "Tecnología para mentes libres".
+Equipo inicial: Dirección, Recepción, Comercial.
+
+## Pendiente a propósito
+Chat con cada agente dentro de la oficina y botón de aprobar trabajos: lo pidió dejar para después.
