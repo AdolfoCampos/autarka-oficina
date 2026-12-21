@@ -26,5 +26,15 @@ Petróleo #19343B · Menta #61B692 · Lima #A6C35F · Ámbar #F0A52A · Crema #F
 Fuentes: Titillium Web, Bebas Neue, Work Sans. Lema: "Tecnología para mentes libres".
 Equipo inicial: Dirección, Recepción, Comercial.
 
+## Equipo y flujo de operación
+**Dirección** es la sesión principal de Claude: coordina, fija prioridades y delega. Sigue `objetivos.md` y se activa con `/revision`.
+Subagentes en `.claude/agents/`: **recepcion**, **comercial**, **marketing**, **web**.
+
+Flujo: mensaje entrante (`mensajes/nuevos/`) → Recepción → si hay interés abre `casos/<id>/` → Comercial → propuesta → `etapa: esperando-pago` → **Adolfo verifica el pago en su banco y autoriza la producción**.
+
+Reglas de oro: nada se envía ni se publica sin aprobación de Adolfo; nadie inventa precios ni plazos; los precios oficiales se escriben aquí en este archivo cuando Adolfo los defina.
+
+Precios y alcance de la Oficina Virtual IA: (pendiente, los define Adolfo)
+
 ## Pendiente a propósito
 Chat con cada agente dentro de la oficina y botón de aprobar trabajos: lo pidió dejar para después.

@@ -8,10 +8,10 @@
 - Prueba con agentes backend y frontend: la oficina refleja la actividad.
 
 ## En curso
-- Ninguno.
+- Equipo de Autarka escrito (recepcion, comercial, marketing, web + Dirección con `/revision`). Falta que Adolfo lo pruebe en su PC con el mensaje de ejemplo.
 
 ## Siguiente
-1. Definir el equipo de Autarka (Dirección, Recepción, Comercial) en `.claude/agents/` o `.agent-office.json`.
+1. Probar el recorrido completo con `mensajes/nuevos/ejemplo-001.md` y ajustar.
 2. Colores de la marca y traducción de la interfaz al español.
 3. Memoria compartida (MCP) y skills por agente.
 4. Arreglar JARVIS para Windows (`findClaude`, separador de PATH).
