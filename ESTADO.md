@@ -9,10 +9,15 @@
 - Equipo de Autarka (recepcion, comercial, marketing, web + Dirección con `/revision`) corrió el recorrido completo: Recepción abrió el caso de Laura, Marketing dejó 3 borradores, Dirección resumió lo que Adolfo debe aprobar.
 
 ## En curso
-- Ajustes al equipo según lo que se vea en las pruebas.
+- Ficha del producto (`producto/ficha-producto.md`) lista para corrección de Adolfo.
+- Rediseño de marca/mensajes desde la ficha; lo anterior archivado en `archivo/`.
 
 ## Siguiente
-1. Definir cómo se paga el consumo de IA de cada cliente (medir consumo real en pruebas).
+1. Cerrar la ficha del producto.
+2. Conectar el correo como primer canal real en la oficina de demostración.
+3. Recorrido pixel-art con la Recepcionista (demo para prospectos).
+4. Pilotos con empresas de familiares.
+5. Definir cómo se paga el consumo de IA de cada cliente (medir consumo real en pruebas).
 2. Colores de la marca y traducción de la interfaz al español.
 3. Memoria compartida (MCP) y skills por agente.
 4. Arreglar JARVIS para Windows (`findClaude`, separador de PATH).

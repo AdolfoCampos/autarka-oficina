@@ -5,10 +5,7 @@
 Autarka Systems desarrolla infraestructura empresarial inteligente. Producto: **Oficina Virtual IA**, una oficina digital configurable con empleados digitales especializados bajo supervisión humana. Lema: **Tecnología para mentes libres.**
 
 ## Estado real del producto (decir siempre la verdad)
-- El producto está **en desarrollo**. Se han hecho pruebas de laboratorio con datos ficticios; no es una oficina operando en producción con clientes.
-- No hay tarifas publicadas ni contratación activa. Nunca dar precios en publicaciones ni mensajes: "Importes y condiciones por aprobar". Moneda de referencia: MXN.
-- Oficina inicial: Recepción, Dirección y Comercial. Marketing digital y Operaciones son ampliaciones futuras, sujetas a desarrollo y validación.
-- Recepción y los demás agentes **no leen canales reales todavía**. Hablar de ellos en términos de lo que están diseñados para hacer ("está diseñada para…", "apoya…", "en desarrollo").
+La fuente única es `producto/ficha-producto.md`. Solo se afirma como hecho lo marcado VERIFICADO ahí. Lo marcado DISEÑADO, EN PRUEBAS o PLANEADO se describe como tal ("diseñado para…", "planeamos…"). Nunca dar precios en publicaciones ni mensajes hasta que Adolfo apruebe tarifas.
 
 ## Cómo hablamos
 Audaz, moderna, consciente, profesional. Directa, cercana y precisa. Explicamos el valor en términos de negocio, sin exageraciones ni tecnicismos innecesarios. Tuteo.

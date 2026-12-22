@@ -38,8 +38,11 @@ Precios y alcance de la Oficina Virtual IA (TENTATIVOS, Adolfo aún los afina; n
 - Implementación: 9,000 (pago único).
 - Mantenimiento mensual: entre 2,000 y 3,000.
 - Aparte, el cliente paga el consumo de IA (tokens) que use su oficina; el mecanismo exacto está por definir.
-- Equipo básico: Recepción, Director (puente entre la oficina y el dueño), Web y Comercial.
+- Equipo básico: Dirección, Recepción, Comercial y Web (ver la ficha del producto).
 - Ideas de módulos extra a futuro: Marketing Digital y Operaciones (almacén/inventario).
+
+## Producto
+La fuente única de verdad es `producto/ficha-producto.md` (qué incluye, qué está verificado y qué no). Lo anterior a la ficha está en `archivo/` solo como historial.
 
 ## Marca y comunicación
 - Reglas de voz y de lo que se puede afirmar: `marca/voz-de-marca.md` (resumen del Manual de Identidad v3.0). Logos en `marca/logos/`.
