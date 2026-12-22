@@ -9,13 +9,12 @@
 - Equipo de Autarka (recepcion, comercial, marketing, web + Dirección con `/revision`) corrió el recorrido completo: Recepción abrió el caso de Laura, Marketing dejó 3 borradores, Dirección resumió lo que Adolfo debe aprobar.
 
 ## En curso
-- Ficha del producto (`producto/ficha-producto.md`) lista para corrección de Adolfo.
+- Ficha del producto APROBADA por Adolfo (22 dic). Separa Oficina A (Autarka, en construcción) de Oficina B (cliente, después).
 - Rediseño de marca/mensajes desde la ficha; lo anterior archivado en `archivo/`.
 
 ## Siguiente
-1. Cerrar la ficha del producto.
-2. Conectar el correo como primer canal real en la oficina de demostración.
-3. Recorrido pixel-art con la Recepcionista (demo para prospectos).
+1. Canales en orden: correo, WhatsApp, redes.
+2. Estilo pixel art 2D y Recorrido (recordar demostración del cambio de estilo).
 4. Pilotos con empresas de familiares.
 5. Definir cómo se paga el consumo de IA de cada cliente (medir consumo real en pruebas).
 2. Colores de la marca y traducción de la interfaz al español.
