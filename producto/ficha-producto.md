@@ -36,7 +36,7 @@ Extras futuros: Marketing digital, Operaciones (almacén/inventario, a medida), 
 | Marketing prepara borradores | VERIFICADO | Sin publicar. |
 | Producción y Entrega, Soporte | DISEÑADO | Agentes creados, sin probar. |
 | Comercial lleva un caso hasta "esperando pago" y avisa | DISEÑADO | Falta correr el caso completo. |
-| Canal de correo conectado | EN PRUEBAS | Gmail de Autarka conectado en modo solo lectura (permiso mínimo de Google). Envío y borradores bloqueados. |
+| Lectura de correo (Gmail, solo lectura) | VERIFICADO | Probado el 22 dic 2026 con un correo real: leído, guardado, caso abierto y borrador sin enviar. Envío, borradores y etiquetas bloqueados. Pendiente: que el agente Recepción lo haga por sí mismo. |
 | Canal de WhatsApp conectado | PLANEADO | Segundo. API oficial de WhatsApp Business (Meta): verificar requisitos y costos. |
 | Canal de Instagram/redes conectado | PLANEADO | Tercero. Verificar requisitos vigentes. |
 | Supervisión del consumo de IA | PLANEADO | Medir en pruebas. |
