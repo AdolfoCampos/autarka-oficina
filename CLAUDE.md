@@ -41,5 +41,11 @@ Precios y alcance de la Oficina Virtual IA (TENTATIVOS, Adolfo aún los afina; n
 - Equipo básico: Recepción, Director (puente entre la oficina y el dueño), Web y Comercial.
 - Ideas de módulos extra a futuro: Marketing Digital y Operaciones (almacén/inventario).
 
+## Marca y comunicación
+- Reglas de voz y de lo que se puede afirmar: `marca/voz-de-marca.md` (resumen del Manual de Identidad v3.0). Logos en `marca/logos/`.
+- Contacto de Autarka: WhatsApp 56 4878 5950.
+- El producto está en desarrollo: no prometer funciones que no están verificadas ni dar precios.
+- Pendiente decidir: firma oficial de los mensajes y si la oficina base incluye Web además de Recepción, Dirección y Comercial.
+
 ## Pendiente a propósito
 Chat con cada agente dentro de la oficina y botón de aprobar trabajos: lo pidió dejar para después.
