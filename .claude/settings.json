@@ -26,6 +26,10 @@
       "mcp__claude_ai_Gmail__untrash_message",
       "mcp__claude_ai_Gmail__untrash_thread",
       "mcp__claude_ai_Gmail__download_gmail_attachment"
+    ],
+    "allow": [
+      "Edit(/casos/**)",
+      "Edit(/mensajes/**)"
     ]
   }
 }
