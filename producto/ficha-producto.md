@@ -77,7 +77,7 @@ Mercado inicial: México. Expansión internacional, a largo plazo.
 
 ## 7. Decisiones abiertas
 - Aviso de privacidad de Autarka: borrador publicado en docs/privacidad.html (necesita revisión de un abogado antes de usarse con clientes reales).
-1. Firma oficial de los mensajes.
+1. RESUELTA (22 dic 2026): la firma oficial de los mensajes es "Equipo Autarka Systems".
 2. Logos finales (isotipo en SVG).
 3. Moneda de la implementación (asumida MXN).
 4. Enlace del recorrido: botón o ID especial.
