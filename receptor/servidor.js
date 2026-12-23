@@ -126,6 +126,13 @@ const servidor = http.createServer((req, res) => {
     res.writeHead(200).end('ok'); // responder rapido a Meta
     let datos; try { datos = JSON.parse(crudo.toString('utf8')); } catch { return; }
     let nuevos = 0;
+    { // resumen de cada aviso valido de Meta (sin datos personales), para diagnostico
+      let campos = [], msgs = 0, estados = 0;
+      for (const e of datos.entry || []) for (const c of e.changes || []) {
+        campos.push(c.field); msgs += (c.value?.messages || []).length; estados += (c.value?.statuses || []).length;
+      }
+      console.log(`Aviso valido de Meta: campos=${campos.join(',') || '-'} mensajes=${msgs} estados=${estados}`);
+    }
     for (const e of datos.entry || []) for (const c of e.changes || []) {
       const v = c.value || {};
       const nombres = {};
