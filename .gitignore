@@ -9,6 +9,7 @@ mensajes/procesados/*
 mensajes/avisos/*
 casos/*
 !mensajes/nuevos/ejemplo-001.md
+!mensajes/nuevos/ejemplo-002-whatsapp-ferreteria.md
 !mensajes/*/.gitkeep
 !casos/_plantilla/
 !casos/_plantilla/**
