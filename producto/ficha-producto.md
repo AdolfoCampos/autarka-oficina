@@ -56,6 +56,8 @@ Es un recorrido explicativo; se declara así hasta que muestre casos reales.
 ## 3. Modelo de entrega (cuando llegue)
 Una instalación por cliente, con sus cuentas. Autarka entrega enlaces, archivos y kit de usuario, y cobra mantenimiento mensual. El cliente paga el consumo de IA y el dominio. Servidor: uno por cliente (mínimo 4 GB de RAM).
 
+**Paquete de entrega de la Oficina B, requisitos de WhatsApp (anotado el 22 dic 2026):** cada cliente que quiera su propio WhatsApp necesitará su propia app de Meta, publicada, con su portafolio comercial y su propio aviso de privacidad (Meta pide la URL para publicar). Incluir en el kit de entrega la guía para crearlos, y que cada cliente use su propio número y sus propias cuentas.
+
 ## 4. Precio estimado (tentativo, NO publicar)
 - Mantenimiento mensual: 2,000–3,000 MXN (equivalente a menos que un empleado más).
 - Implementación: 9,000 MXN (asumido en pesos; confirmar). Revisar cuando esté definido el alcance de la oficina B.
@@ -74,6 +76,7 @@ Mercado inicial: México. Expansión internacional, a largo plazo.
 4. Definir y empaquetar la oficina B desde la A.
 
 ## 7. Decisiones abiertas
+- Aviso de privacidad de Autarka: borrador publicado en docs/privacidad.html (necesita revisión de un abogado antes de usarse con clientes reales).
 1. Firma oficial de los mensajes.
 2. Logos finales (isotipo en SVG).
 3. Moneda de la implementación (asumida MXN).
