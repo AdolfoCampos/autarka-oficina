@@ -66,7 +66,7 @@ function guardar(m, nombre, valorNumero) {
   const texto = limpiar(cuerpoDe(m));
   const md = [
     'Canal: WhatsApp',
-    `De: ${limpiar(nombre || 'sin nombre')} (${limpiar(m.from)})`,
+    `De: ${limpiar(nombre || 'sin nombre')} (${limpiar(m.from || m.from_user_id || 'sin telefono ni identificador')})`,
     `Fecha: ${iso}`,
     `Tipo: ${limpiar(m.type)}`,
     `ID de WhatsApp: ${limpiar(m.id)}`,
@@ -128,10 +128,11 @@ const servidor = http.createServer((req, res) => {
     let nuevos = 0;
     for (const e of datos.entry || []) for (const c of e.changes || []) {
       const v = c.value || {};
-      const nombres = Object.fromEntries((v.contacts || []).map((k) => [k.wa_id, k.profile?.name]));
+      const nombres = {};
+      for (const k of v.contacts || []) { if (k.wa_id) nombres[k.wa_id] = k.profile?.name; if (k.user_id) nombres[k.user_id] = k.profile?.name; }
       for (const m of v.messages || []) {
         if (!m.id || vistos.has(m.id)) continue;
-        try { const f = guardar(m, nombres[m.from], v.metadata?.display_phone_number); marcarVisto(m.id); nuevos++; console.log('Mensaje guardado:', path.basename(f)); }
+        try { const f = guardar(m, nombres[m.from] || nombres[m.from_user_id], v.metadata?.display_phone_number); marcarVisto(m.id); nuevos++; console.log('Mensaje guardado:', path.basename(f)); }
         catch (err) { console.error('No pude guardar el mensaje:', err.code || err.message); }
       }
       // v.statuses (enviado/entregado/leido) se ignoran a proposito
