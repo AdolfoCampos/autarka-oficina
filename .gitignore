@@ -1,0 +1,16 @@
+# Claves y secretos: nunca al repo
+.env
+*.env
+receptor/.env
+
+# Datos reales de clientes: viven solo en la PC o el servidor, nunca en GitHub (el repo es publico)
+mensajes/nuevos/*
+mensajes/procesados/*
+mensajes/avisos/*
+casos/*
+!mensajes/nuevos/ejemplo-001.md
+!mensajes/*/.gitkeep
+!casos/_plantilla/
+!casos/_plantilla/**
+receptor/registro/
+node_modules/
