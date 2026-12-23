@@ -37,7 +37,7 @@ Extras futuros: Marketing digital, Operaciones (almacén/inventario, a medida), 
 | Producción y Entrega, Soporte | DISEÑADO | Agentes creados, sin probar. |
 | Comercial lleva un caso hasta "esperando pago" y avisa | DISEÑADO | Falta correr el caso completo. |
 | Lectura de correo (Gmail, solo lectura) | VERIFICADO | Probado el 22 dic 2026 con un correo real: leído, guardado, caso abierto y borrador sin enviar. Envío, borradores y etiquetas bloqueados. Pendiente: que el agente Recepción lo haga por sí mismo. |
-| Canal de WhatsApp conectado | PLANEADO | Segundo. API oficial de WhatsApp Business (Meta): verificar requisitos y costos. |
+| Canal de WhatsApp conectado | EN PRUEBAS | Segundo. API oficial de Meta (Cloud API). VERIFICADO el 22 dic 2026: envío de un mensaje de plantilla desde el número de prueba de Meta a un teléfono real. Falta: recibir mensajes (webhook), número real, respuestas de Recepción. Las respuestas de texto libre solo caben dentro de la ventana de 24 h tras el mensaje del cliente. |
 | Canal de Instagram/redes conectado | PLANEADO | Tercero. Verificar requisitos vigentes. |
 | Supervisión del consumo de IA | PLANEADO | Medir en pruebas. |
 | Oficina en pixel art 2D | PLANEADO | Después de los canales. |
